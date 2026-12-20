@@ -1,8 +1,8 @@
 cask "scrawl" do
-  version "0.0.16"
-  sha256 "f635b1b448e0a4ffc1af34d427f25f094881c4175a8e2360cceb26dd95fe8c66"
+  version "0.1.0"
+  sha256 "96f3075e9d6650364b7216b84392b21e8ac3cc05dc6becd2d12ae37b444ee232"
 
-  url "https://github.com/Jetemple/Scrawl/releases/download/v0.0.16/Scrawl-0.0.16.zip"
+  url "https://github.com/Jetemple/Scrawl/releases/download/v0.1.0/Scrawl-0.1.0.zip"
   name "Scrawl"
   desc "Local-first voice-to-text for macOS"
   homepage "https://github.com/Jetemple/Scrawl"
